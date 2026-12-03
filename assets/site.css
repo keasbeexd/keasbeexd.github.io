@@ -203,6 +203,9 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 
 /* Support: a dialog with the IDE's green buttons */
 .support .text { display: grid; gap: 0.9rem; }
+.costs { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.3rem; }
+.costs li { padding-left: 2ch; text-indent: -2ch; }
+.costs li::before { content: "\2022\00a0"; color: var(--yellow); }
 .buttons { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; margin-top: 1.4rem; }
 .btn {
   display: inline-block;
