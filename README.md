@@ -7,3 +7,10 @@ Personal site, served by GitHub Pages: the home page, and Cloudroll's page, priv
 CSS and JS are linked with a `?v=` stamp so a page and its assets update together (GitHub Pages lets browsers cache each file for 10 minutes). After changing a `.css` or `.js` file, bump the stamp in every page that links it.
 
 Link previews (X, Discord, Reddit) use `assets/og-home.png` and `cloudroll/og.png` (1200x630), named in each page's `og:image` tag. Remake them when a page's look or projects change.
+
+## Licence
+
+AGPL-3.0-or-later, Copyright (c) 2026 Marc @keasbeexd; see [LICENSE](LICENSE).
+Earlier commits were published with no licence. Not covered: the fonts in
+`assets/fonts` (Figtree, Fredoka, IBM Plex Mono, VT323) are under the SIL Open
+Font License 1.1, and the sample photos in `cloudroll/demo` keep their own terms.
