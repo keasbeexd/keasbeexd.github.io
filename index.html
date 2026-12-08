@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>keasbeexd</title>
-<meta name="description" content="U.S. Marine veteran, gamer and tinkerer. I build free, open-source software: Cloudroll, an iPhone app for Nextcloud Memories; NGM, a guild suite for World of Warcraft: Forever; and Omarchy plugins like Keepwell and Mouse CTRL.">
+<meta name="description" content="U.S. Marine veteran, gamer and tinkerer. I build free, open-source software: Cloudroll, an iPhone app for Nextcloud Memories; and NGM, a guild suite for World of Warcraft: Forever.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="keasbeexd">
 <meta property="og:title" content="keasbeexd">
-<meta property="og:description" content="Free, open-source software I build for things I use: Cloudroll, NGM, Keepwell, Mouse CTRL and more.">
+<meta property="og:description" content="Free, open-source software I build for things I use: Cloudroll, NGM and more.">
 <meta property="og:url" content="https://keasbeexd.github.io/">
 <meta property="og:image" content="https://keasbeexd.github.io/assets/og-home.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="keasbeexd's ABOUT.PAS window in a blue DOS IDE, listing Cloudroll, NGM, Keepwell and Mouse CTRL">
+<meta property="og:image:alt" content="keasbeexd's ABOUT.PAS window in a blue DOS IDE, listing Cloudroll, NGM Addon, NGM Peon and NGM Desktop">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@keasbeexd">
 <meta name="theme-color" content="#aaaaaa">
@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/site.css?v=20261203">
 <link rel="preload" href="/assets/fonts/vt323.woff2" as="font" type="font/woff2" crossorigin>
-<script src="/assets/ide.js?v=20261112" defer></script>
+<script src="/assets/ide.js?v=20261208" defer></script>
 </head>
 <body>
 <nav class="menubar" aria-label="Main">
@@ -42,7 +42,7 @@
     <div class="comment">
       <p><span class="cm" aria-hidden="true">{ </span>Proud American, U.S. Marine Corps infantry veteran and IT guy in Florida.</p>
       <p>Off the clock I'm a gamer and a tinkerer, and a lifelong New Jersey Devils and Jacksonville Jaguars fan.</p>
-      <p>In my spare time I build open-source software for things I use myself: <a href="/cloudroll/">Cloudroll</a>, an iPhone app for my Nextcloud photos; <a href="https://ngmpeon.app">the NGM Addon and NGM Peon</a>, a guild addon and Discord bot for World of Warcraft: Forever; <a href="#projects">plugins for my Omarchy desktop</a>; and other side projects. All of it is free.<span class="cm" aria-hidden="true"> }</span></p>
+      <p>In my spare time I build open-source software for things I use myself: <a href="/cloudroll/">Cloudroll</a>, an iPhone app for my Nextcloud photos; <a href="https://ngmpeon.app">the NGM Addon and NGM Peon</a>, a guild addon and Discord bot for World of Warcraft: Forever; and other side projects. All of it is free.<span class="cm" aria-hidden="true"> }</span></p>
     </div>
     <p class="src"><span class="kw">begin</span></p>
     <p class="src body">WriteLn(<span class="str">'Semper Fi!'</span>);</p>
@@ -60,16 +60,6 @@
           <td class="name"><a href="/cloudroll/">Cloudroll</a></td>
           <td class="what">An iPhone app for Nextcloud Memories. Your phone's photos and your server's photos in one timeline, with a native photo viewer, Live Photos, editing and a Face ID lock. Free on the <a href="https://apps.apple.com/us/app/cloudroll-for-memories/id6834525872">App Store</a>.<br><code>io.github.keasbeexd.cloudroll</code></td>
           <td class="runs">iOS</td>
-        </tr>
-        <tr>
-          <td class="name"><a href="https://github.com/keasbeexd/omarchy-keepwell">Keepwell</a></td>
-          <td class="what">Security, privacy and system care for Omarchy, made easy for people new to Linux. A shield in the bar tells you when something needs a look, and one click opens nineteen checks with clear next steps, deep scans when you want them and every command shown before it runs.<br><code>keasbeexd.keepwell</code></td>
-          <td class="runs">Omarchy</td>
-        </tr>
-        <tr>
-          <td class="name"><a href="https://github.com/keasbeexd/omarchy-mouse-ctrl">Mouse CTRL</a></td>
-          <td class="what">Battery, DPI stages, LED colors, polling rate and sensor settings for gaming mice whose makers only ship a Windows app. It's ready to go for G-Wolves and Pulsar mice, and its guided setup can build a profile for any other mouse.<br><code>keasbeexd.mousectrl</code></td>
-          <td class="runs">Omarchy</td>
         </tr>
         <tr class="dir">
           <td class="name">NGM\</td>
@@ -91,8 +81,23 @@
           <td class="what">A small companion app that keeps the NGM Addon and NGM Peon in sync by itself. It runs quietly in the background while you play, so nobody has to copy codes back and forth.<br><code>app.ngmpeon.desktop</code></td>
           <td class="runs">Windows, macOS, Linux</td>
         </tr>
-        <tr>
-          <td class="name"><a href="https://github.com/keasbeexd/omarchy-spanned-background">Spanned Background</a></td>
+        <tr class="dir">
+          <td class="name">ARCHIVE\</td>
+          <td class="what">Omarchy plugins from before I moved to NixOS. The code is still up, but I no longer maintain them.</td>
+          <td class="runs">&lt;DIR&gt;</td>
+        </tr>
+        <tr class="sub">
+          <td class="name"><span class="tree" aria-hidden="true">&#9500;&#9472; </span><a href="https://github.com/keasbeexd/omarchy-keepwell">Keepwell</a></td>
+          <td class="what">Security, privacy and system care for Omarchy, made easy for people new to Linux. A shield in the bar tells you when something needs a look, and one click opens nineteen checks with clear next steps, deep scans when you want them and every command shown before it runs.<br><code>keasbeexd.keepwell</code></td>
+          <td class="runs">Omarchy</td>
+        </tr>
+        <tr class="sub">
+          <td class="name"><span class="tree" aria-hidden="true">&#9500;&#9472; </span><a href="https://github.com/keasbeexd/omarchy-mouse-ctrl">Mouse CTRL</a></td>
+          <td class="what">Battery, DPI stages, LED colors, polling rate and sensor settings for gaming mice whose makers only ship a Windows app. It's ready to go for G-Wolves and Pulsar mice, and its guided setup can build a profile for any other mouse.<br><code>keasbeexd.mousectrl</code></td>
+          <td class="runs">Omarchy</td>
+        </tr>
+        <tr class="sub">
+          <td class="name"><span class="tree" aria-hidden="true">&#9492;&#9472; </span><a href="https://github.com/keasbeexd/omarchy-spanned-background">Spanned Background</a></td>
           <td class="what">Stretches one wallpaper across all of your monitors, edge to edge, like the Span setting on Windows. It replaces Omarchy's built-in background service, so the background picker and theme switching keep working.<br><code>keasbeexd.spanned-background</code></td>
           <td class="runs">Omarchy</td>
         </tr>

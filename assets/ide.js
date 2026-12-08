@@ -67,7 +67,7 @@
     }
     return "just now";
   };
-  const CACHE = "keasbeexd.github.v2";
+  const CACHE = "keasbeexd.github.v3";
   let github = null; // { repo: { pushed, stars, version? } }
 
   async function loadGitHub() {
@@ -82,7 +82,7 @@
     await Promise.all(projects.map(async (p) => {
       const r = repos.find((x) => x.name === p.repo);
       if (!r) return;
-      d[p.repo] = { pushed: r.pushed_at, stars: r.stargazers_count };
+      d[p.repo] = { pushed: r.pushed_at, stars: r.stargazers_count, archived: r.archived };
       if (p.release) {
         // the latest full release (pre-releases aren't "latest")
         try {
@@ -106,7 +106,7 @@
     if (!g) return "";
     const parts = [];
     if (g.version) parts.push(`v${g.version}`);
-    parts.push(`updated ${ago(g.pushed)}`);
+    parts.push(g.archived ? "archived" : `updated ${ago(g.pushed)}`);
     if (g.stars) parts.push(`${g.stars} star${g.stars === 1 ? "" : "s"}`);
     return parts.join(" \u00b7 ");
   };
