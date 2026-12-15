@@ -2,7 +2,7 @@
 
 # keasbeexd.github.io
 
-<img src="assets/favicon.svg" width="96" alt="The site's mark: a Turbo Pascal style blue editor window with a yellow K">
+<img src="assets/favicon.svg" width="96" alt="The site's mark: a blue Turbo Pascal style editor window">
 
 Personal site of keasbeexd, served by GitHub Pages: a home page that works like a Turbo Pascal IDE, plus Cloudroll's page, privacy policy and support page.
 
