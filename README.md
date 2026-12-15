@@ -1,6 +1,18 @@
+<div align="center">
+
 # keasbeexd.github.io
 
+<img src="assets/favicon.svg" width="96" alt="The site's mark: a blue Turbo Pascal style editor window">
+
+Personal site of keasbeexd, served by GitHub Pages: a home page that works like a Turbo Pascal IDE, plus Cloudroll's page, privacy policy and support page.
+
+![The home page's link preview: keasbeexd in the Turbo Pascal IDE look](assets/og-home-v3.png)
+
+[Visit the site](https://keasbeexd.github.io/) · [Cloudroll](https://keasbeexd.github.io/cloudroll/) · [GitHub profile](https://github.com/keasbeexd)
+
 [![Support on Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/keasbeexd) [![Sponsor on GitHub](https://img.shields.io/badge/Sponsor_on-GitHub-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/keasbeexd)
+
+</div>
 
 Personal site, served by GitHub Pages: the home page, and Cloudroll's page, privacy policy and support page. Plain HTML and CSS with two small scripts, no build step and no libraries: `assets/ide.js` makes the home page's IDE work (File, Compile, Window and Help menus, windows, F-keys, Make with live GitHub data, a DOS shell, a CRT effect that is on by default) and `cloudroll/demo.js` drives the phone mockup on the Cloudroll page. Both pages read fine without them.
 
